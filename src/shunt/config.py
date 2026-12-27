@@ -38,7 +38,7 @@ class Route:
     deferrable: bool = False
 
 ROUTES = {
-    'support_chat': Route(('anthropic', 'openai', 'gemini'), timeout_s=20, hedge_after_s=1.5),
+    'support-chat': Route(('anthropic', 'openai', 'gemini'), timeout_s=20, hedge_after_s=1.5),
     "classify": Route(("openai", "gemini", "anthropic"), timeout_s=5),
     "summarize": Route(("gemini", "anthropic", "openai"), timeout_s=60, deferrable=True)
 }
